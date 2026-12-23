@@ -1,0 +1,25 @@
+Open Database License (ODbL) v1.0 & Open-Data-Lizenzen — Datenlizenz (terrauncover-navi)
+
+Die OpenStreetMap-basierten Routing-Graphen (`*.bin.gz`) und Katalogdateien (`index.json`) in diesem
+Repository stehen unter der Open Database License (ODbL) v1.0.
+
+Vollständiger Lizenztext: https://opendatacommons.org/licenses/odbl/1-0/
+Human-readable summary:  https://opendatacommons.org/licenses/odbl/summary/
+
+Kurz zusammengefasst verpflichtet die ODbL dazu:
+
+1. **Attribution** — jede öffentliche Nutzung muss die Quelle nennen
+   ("© OpenStreetMap-Mitwirkende, ODbL" sowie dieses Repository).
+2. **Share-Alike** — abgeleitete Datenbanken müssen wieder unter der ODbL stehen. Die App selbst
+   (Code) sowie private Nutzerdaten (Collective Database) bleiben davon unberührt; betroffen sind
+   nur abgeleitete OpenStreetMap-Datensätze.
+3. **Keep open** — wer die Daten weiterverbreitet, muss die Lizenzbedingungen weitergeben.
+
+Quellen der Inhalte:
+
+- `*-foot.bin.gz`, `*-bicycle.bin.gz`, `index.json` — abgeleitet aus OpenStreetMap / Geofabrik-Extrakten
+  (© OpenStreetMap-Mitwirkende, ODbL 1.0).
+- Optionale Höhendaten (sofern im Header-Flag `HAS_ELEVATION` aktiviert) — abgeleitet aus frei verfügbaren
+  Höhenmodellen (Copernicus DEM GLO-30 / NASA SRTM, Public Domain bzw. Open-Data-Lizenz).
+
+(Übernommen aus terrauncover-data/LICENSE-DATA.)

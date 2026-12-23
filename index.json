@@ -1,0 +1,12 @@
+{
+  "v": 1,
+  "schemaVersion": 1,
+  "modes": [
+    "foot",
+    "bicycle"
+  ],
+  "generatedAt": "2026-12-23",
+  "attribution": "© OpenStreetMap contributors (ODbL)",
+  "license": "ODbL-1.0",
+  "regions": []
+}

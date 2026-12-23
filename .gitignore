@@ -1,0 +1,13 @@
+# Lokale Rohdaten & temporäre Build-Dateien (nicht einchecken)
+*.osm.pbf
+*.pbf
+*.tmp
+*.download
+*.hgt
+*.tif
+*.tiff
+dem/
+raw/
+node_modules/
+.DS_Store
+Thumbs.db
